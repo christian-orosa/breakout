@@ -1,5 +1,7 @@
 # Breakout Clone (OpenGL / C++)
+## Gameplay
 
+[▶ Watch Gameplay](https://www.youtube.com/watch?v=AeHQU2aAq0I)
 ## How to run
 
 1. Download the latest release
