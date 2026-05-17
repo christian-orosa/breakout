@@ -1,5 +1,11 @@
 # Breakout Clone (OpenGL / C++)
 
+## How to run
+
+1. Download the latest release
+2. Extract the ZIP file
+3. Run `SanFierro_Project.exe`
+
 ## Technologies
 
 - C++
